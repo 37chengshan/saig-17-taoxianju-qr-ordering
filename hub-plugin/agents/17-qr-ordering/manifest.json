@@ -1,0 +1,40 @@
+{
+  "id": "17-qr-ordering",
+  "orderNo": "17",
+  "name": "陶仙居扫码点单",
+  "subtitle": "堂食扫码推荐、后厨接单与即时售罄改价",
+  "panel": "后厨与菜单台",
+  "placeholder": "问老人小孩不辣搭配，或吩咐把某道菜标售罄、调价…",
+  "kubaiIcon": "shopping-bag",
+  "oklchHue": 22,
+  "stagePresence": "mascot+orb",
+  "defaultPanelWidth": 690,
+  "panelDefaultOpen": true,
+  "composerCapabilities": {
+    "imagePasteAndDrop": false,
+    "fileImportAccept": [".json", ".txt"],
+    "voiceInput": true
+  },
+  "quickStarters": [
+    {
+      "label": "老人小孩不辣搭配",
+      "prompt": "两位老人带小孩堂食，不吃辣想吃清淡好入口的面和热汤，请按在售菜单推荐并配好一单。",
+      "actionType": "prompt"
+    },
+    {
+      "label": "双倍鱼籽标售罄",
+      "prompt": "午高峰双倍鱼籽炸酱面刚卖完了，帮我在菜单台标为已售罄并确认当前在售菜品。",
+      "actionType": "prompt"
+    },
+    {
+      "label": "两人吃饱招牌套餐",
+      "prompt": "两个人堂食坐 A03 桌，想吃招牌鱼籽炸酱面配老卤牛肉拌面和小菜热饮，帮我算清准确总价。",
+      "actionType": "prompt"
+    }
+  ],
+  "rightCanvasComponent": "17-qr-ordering",
+  "redlines": [
+    "所有菜品价格严格以菜单整数分为准，禁止编造菜单外菜品或虚构划线原价。",
+    "严禁使用极限夸大词或食疗功效用语，不收集顾客手机号，不拉起真实收款。"
+  ]
+}
